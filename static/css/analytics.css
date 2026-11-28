@@ -912,7 +912,33 @@ done duplicate
     letter-spacing: 0;
 }
 
+.business-card-header span {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--muted);
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
 
+.business-card-header h2 {
+    margin: 0;
+    color: var(--text);
+    font-size: 18px;
+}
+
+.business-chart-container {
+    height: 330px;
+    padding: 20px;
+}
+
+.business-chart-container.small {
+    height: 290px;
+}
+
+.business-chart-container.product-chart {
+    height: 400px;
+}
 /* =========================================================
    TABLE
 ========================================================= */
