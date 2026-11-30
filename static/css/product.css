@@ -421,7 +421,23 @@
     text-align: center;
     color: #64748b !important;
 }
+.product-table-card {
+    overflow: hidden;
+    border: 1px solid #1e293b;
+    border-radius: 18px;
+    background: #111827;
+}
 
+.product-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.product-table {
+    width: 100%;
+    min-width: 1000px;
+    border-collapse: collapse;
+}
 
 /* =========================================================
    GROWTH / RETURN STATES
