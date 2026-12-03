@@ -773,7 +773,30 @@ done duplicate
     font-size: 10px;
     outline: none;
 }
+done duplicate 
+.business-card-header span {
+    display: block;
+    margin-bottom: 6px;
+    color: var(--muted);
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
 
+.business-card-header h2 {
+    margin: 0;
+    color: var(--text);
+    font-size: 18px;
+}
+
+.business-chart-container {
+    height: 330px;
+    padding: 20px;
+}
+
+.business-chart-container.small {
+    height: 290px;
+}
 .business-date-form button,
 .business-date-form a {
     height: 38px;
