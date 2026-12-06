@@ -232,11 +232,16 @@
 
 .product-chart-header span {
     display: block;
-    margin-top: 5px;
+    margin-top: 8px;
     color: #64748b;
-    font-size: 11px;
+    font-size: 13px;
 }
-
+.product-chart-header{
+    display: block;
+    margin-top: 8px;
+    color: #64748b;
+    font-size: 13px;
+}
 .product-chart-container {
     position: relative;
     height: 310px;
