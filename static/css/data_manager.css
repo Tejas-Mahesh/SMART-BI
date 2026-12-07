@@ -421,7 +421,27 @@
     color: #374151;
     font-weight: 700;
 }
+.security-card p {
+    color: #6b7280;
+    font-size: 12px;
+    line-height: 1.6;
+}
 
+.security-card {
+    background: #111827;
+    border-color: #111827;
+    color: white;
+}
+
+.security-icon {
+    min-width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 .data-preview-table td {
     color: #4b5563;
 }
