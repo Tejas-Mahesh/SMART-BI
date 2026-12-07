@@ -30,7 +30,7 @@ body {
 /* SIDEBAR */
 
 .sidebar {
-    width: 260px;
+    width: 280px;
     min-height: 100vh;
     background: var(--sidebar);
     color: white;
@@ -42,7 +42,7 @@ body {
 }
 
 .brand {
-    padding: 24px 20px;
+    padding: 30px 24px;
     display: flex;
     align-items: center;
     gap: 12px;
@@ -90,7 +90,7 @@ body {
     align-items: center;
     gap: 12px;
     padding: 10px 12px;
-    margin-bottom: 3px;
+    margin-bottom: 5px;
     color: #d1d5db;
     text-decoration: none;
     border-radius: 8px;
